@@ -1,0 +1,10 @@
+node_modules/
+.env
+
+/src/generated/prisma
+
+# AI coding-tool skills (local tooling, not part of the app)
+.agents/
+.claude/
+.windsurf/
+skills-lock.json
