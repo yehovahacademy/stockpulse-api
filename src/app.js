@@ -7,6 +7,7 @@ import watchlistRoutes from "./modules/watchlist/watchlist.route.js";
 import portfolioRoutes from "./modules/portfolio/portfolio.route.js";
 import newsRoutes from "./modules/news/news.route.js";
 import dashboardRoutes from "./modules/dashboard/dashboard.route.js";
+import chatRoutes from "./modules/chat/chat.route.js";
 import { notFound, errorHandler } from "./middleware/error.middleware.js";
 
 const app = express();
@@ -37,6 +38,9 @@ app.use("/api/portfolio", portfolioRoutes);
 
 // Dashboard (login required)
 app.use("/api/dashboard", dashboardRoutes);
+
+// AI assistant (login required)
+app.use("/api/chat", chatRoutes);
 
 // Must come after all routes
 app.use(notFound);

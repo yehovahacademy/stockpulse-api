@@ -33,6 +33,15 @@ const env = {
     apiKey: process.env.ALPHA_VANTAGE_API_KEY,
     requestsPerDay: Number(process.env.ALPHA_VANTAGE_REQUESTS_PER_DAY) || 25,
   },
+  // AI assistant (POST /api/chat). Optional: without a key the chat route answers 503.
+  gemini: {
+    apiKey: process.env.GEMINI_API_KEY,
+    model: process.env.GEMINI_MODEL,
+  },
+  // StockPulse MCP server (stockpulse-mcp, Streamable HTTP). Gives Gemini its tools.
+  mcp: {
+    serverUrl: process.env.MCP_SERVER_URL || "http://127.0.0.1:4000/mcp",
+  },
 };
 
 export default env;
