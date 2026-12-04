@@ -5,6 +5,8 @@ Built with Express 5 and Prisma 7 on PostgreSQL. Market data comes from Twelve D
 
 Frontend: [yehovahacademy/StockPulse](https://github.com/yehovahacademy/StockPulse)
 
+MCP server: [yehovahacademy/stock-pulse-mcp](https://github.com/yehovahacademy/stock-pulse-mcp) (lets AI assistants like Claude read your portfolio, watchlist and market data)
+
 ## Tech stack
 
 - **Node.js** 22.18+ (developed on 24). The app imports Prisma's generated `.ts` client directly, which needs Node's built-in TypeScript support.
